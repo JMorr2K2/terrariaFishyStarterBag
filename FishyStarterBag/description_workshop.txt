@@ -1,0 +1,2 @@
+FishyStarterBag is a mod made for Terraria veterans who want a jump start in their world. I have given it a fishing theme containing mostly items immediately available to new players through fishing. Also adds more "cheaty" QOL items. No content is added besides the bag itself, all items in the bag are vanilla... NOT ANYMORE, Fishy Starter Bag 2.0 now has support for Magic Storage!
+Mod source code has been recovered for V3. I look forward to continue supporting this mod through all Terraria's remaining content updates!
